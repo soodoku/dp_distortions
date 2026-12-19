@@ -1,0 +1,36 @@
+# Generated from https://github.com/soodoku/soodoku.github.io/blob/main/research/catalog.json
+# Edit the catalog, not this file.
+cff-version: 1.2.0
+message: If you use these materials, please cite the paper.
+title: "Replication materials for: Deliberative Distortions? Homogenization, Polarization, and Domination in Small Group Discussions"
+authors:
+  - given-names: "Robert"
+    family-names: "Luskin"
+  - given-names: "Gaurav"
+    family-names: "Sood"
+  - given-names: "James"
+    family-names: "Fishkin"
+  - given-names: "Kyu"
+    family-names: "Hahn"
+repository-code: "https://github.com/soodoku/dp_distortions"
+url: "https://gsood.com/research/deliberative-distortions-homogenization-polarization-and-domination-in-small-group-deliberations/"
+preferred-citation:
+  type: article
+  title: "Deliberative Distortions? Homogenization, Polarization, and Domination in Small Group Discussions"
+  authors:
+    - given-names: "Robert"
+      family-names: "Luskin"
+    - given-names: "Gaurav"
+      family-names: "Sood"
+    - given-names: "James"
+      family-names: "Fishkin"
+    - given-names: "Kyu"
+      family-names: "Hahn"
+  journal: "British Journal of Political Science"
+  volume: "52"
+  issue: "3"
+  start: "1205"
+  end: "1225"
+  year: 2022
+  doi: "10.1017/S0007123421000168"
+  url: "https://doi.org/10.1017/S0007123421000168"
